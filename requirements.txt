@@ -1,6 +1,7 @@
-numpy==2.2.6
-pandas==2.2.3
-scikit-learn==1.6.1
-matplotlib==3.10.3
-scipy==1.15.3
-genai
+numpy
+pypdf
+scikit-learn
+sentence-transformers
+python-dotenv
+langchain-core
+langchain-google-genai
